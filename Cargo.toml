@@ -1,0 +1,15 @@
+[package]
+name = "submodular-coordination"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+license = "MIT"
+description = "Multi-agent submodular coordination with per-instance optimality certificates: greedy/lazy/distributed greedy, upper-bound bracket vs brute-force optimum, submodularity audit with counterexamples. Zero dependencies."
+repository = "https://github.com/SuperInstance/submodular-coordination"
+homepage = "https://github.com/SuperInstance/submodular-coordination"
+documentation = "https://docs.rs/submodular-coordination"
+readme = "README.md"
+keywords = ["submodular", "greedy", "multi-agent", "optimization", "coverage"]
+categories = ["algorithms", "mathematics", "science"]
+
+[dependencies]
